@@ -1,7 +1,9 @@
-# Custom Data Generation for YOLOv11 with VOCDataset and Training
+# Custom Data Generation for YOLOv12 with VOCDataset and Training
 
 - place pictures in `uneditedObjects/ ` folder
 - when you finish running the notebook, a new directory titled `finalProduct/` will have your `.blob` file
+
+-----------------
 
 1. Take pictures
 1. Prepare environment
