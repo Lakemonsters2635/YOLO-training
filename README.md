@@ -1,5 +1,4 @@
 # Custom Data Generation for YOLOv11 with VOCDataset and Training
-## works on linux, mac, (almost on windows), and gpu machines
 
 - place pictures in `uneditedObjects/ ` folder
 - when you finish running the notebook, a new directory titled `finalProduct/` will have your `.blob` file
